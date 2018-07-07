@@ -20,7 +20,7 @@
     $ git clone https://github.com/evemuproject/evemu_server.git evemu
     $ cd evemu
     $ cd sql
-    $ wget http://eve.alasiya.net/files/cruc/cru16-mysql5-v1.sql.bz2 -O - | bunzip2 > cru16-mysql5-v1.sql
+    $ wget http://evemu.alasiya.net/files/cruc/cru16-mysql5-v1.sql.bz2 -O - | bunzip2 > cru16-mysql5-v1.sql
     $ cd utils
     $ bash merge-ofic-updates.sh
     
