@@ -12,7 +12,7 @@ sudo apt install cmake
 ```
 Even though it pulls the latest 3.7.2 version, it works just fine.
 
-**4** - Create a workspace for our project and cd into it. Simply put - create a directory we will work with. For example:
+**4** - Create a workspace for our project and cd into it:
 ```
 mkdir evemu
 cd evemu
@@ -39,4 +39,8 @@ the "../" means that CMake will run outside the current (build) folder, which is
 ```
 make
 ```
-**9** - Voilà! Wait for compilation to finish and get your binary in `evemu_server/build/server/bin` folder.
+**9** - Voilà! Wait for compilation to finish and do the mysql configuration:
+
+[MySQL tutorial](https://github.com/evemuproject/evemu_server/wiki/Linux-MySQL-Setup)
+
+**10** - GG! It should be working now, get your binary in `evemu_server/build/server/bin` folder.
