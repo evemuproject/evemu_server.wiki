@@ -1,0 +1,1 @@
+![EVEmu Logo](https://wikiapiary.com/w/images/wikiapiary/1/11/EVEmu_Wiki_Logo.png)
