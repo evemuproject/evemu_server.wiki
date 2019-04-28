@@ -2,7 +2,7 @@
 ![EVEmu Banner](http://eve.alasiya.net/evemu_banner_sm.png)
 #### Useful pages
  * [[Debian-based OSes Setup|Simple-step-by-step-server-compilation-for-Debian-based-OSes]]
- * [[Arch Linux Setup|Linux-Setup]]
+ * [[Arch Linux Setup|Arch-Linux-Setup]]
  * [[Windows Setup|Windows-Setup]]
  * [[(Outdated) Compile on Ubuntu 12.04|HOWTO-compile-on-Ubuntu-12.04LTS]]
  * [[MySQL Setup|Linux-MySQL-Setup]]
