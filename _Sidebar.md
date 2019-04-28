@@ -1,1 +1,1 @@
-![EVEmu Logo](http://eve.alasiya.net/img/logo.png)
+![EVEmu Logo](http://eve.alasiya.net/evemu_banner_sm.png)
