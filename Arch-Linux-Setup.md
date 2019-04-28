@@ -1,5 +1,5 @@
 # Linux Server configuration
-
+**Original Author : Cometo**
 #### Arch Linux
 
     Requirements
