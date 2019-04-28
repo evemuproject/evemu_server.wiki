@@ -1,5 +1,5 @@
 # EVEmu Wiki
-![EVEmu Banner](http://evemu.alasiya.net/evemu_banner_sm.png)
+![EVEmu Banner](http://eve.alasiya.net/evemu_banner_sm.png)
 #### Useful pages
  * [[Debian-based OSes Setup|Simple-step-by-step-server-compilation-for-Debian-based-OSes]]
  * [[Arch Linux Setup|Linux-Setup]]
