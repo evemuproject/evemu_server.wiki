@@ -3,7 +3,7 @@
 
 ### MySQL Configuration options:
 ```
-nano /etc/mysql/my.cnf
+sudo nano /etc/my.cnf.d/server.cnf
 ```
 Inside `[mysqld]`
 * `max_allowed_packet = 1000M`
@@ -14,29 +14,27 @@ Inside `[mysqldump]`
 
 Restart MySQL:
 ```
-systemctl restart mysql
+sudo systemctl restart mariadb
 ```
 
 ### Setup:
 
 ```
-git clone https://github.com/evemuproject/evemu_server.git evemu
-cd evemu
 cd sql
-wget http://evemu.alasiya.net/files/cruc/cru16-mysql5-v1.sql.bz2 -O - | bunzip2 > cru16-mysql5-v1.sql
+wget http://eve.alasiya.net/files/cruc/cru16-mysql5-v1.sql.bz2 -O - | bunzip2 > cru16-mysql5-v1.sql
 cd utils
-bash merge-ofic-updates.sh
+bash ./merge-ofic-updates.sh
 ```
 
 ### MySQL Permissions:
 ```
-mysql -u root -p
+sudo mysql -u root -p
 CREATE USER 'evemu'@'%' IDENTIFIED BY 'evemu';
 GRANT USAGE ON *.* TO 'evemu'@'%' IDENTIFIED BY 'evemu' WITH MAX_QUERIES_PER_HOUR 0 MAX_CONNECTIONS_PER_HOUR 0 MAX_UPDATES_PER_HOUR 0 MAX_USER_CONNECTIONS 0;
 CREATE DATABASE IF NOT EXISTS `evemu`;
 GRANT ALL PRIVILEGES ON `evemu`.* TO 'evemu'@'%'; 
 EXIT;
-cd ../
+cd ../ # you should be in sql/
 mysql -u evemu -p
 use evemu;
 source cru16-mysql5-v1.sql;
