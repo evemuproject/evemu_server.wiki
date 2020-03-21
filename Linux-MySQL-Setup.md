@@ -56,10 +56,12 @@ SHOW CREATE TABLE entity;
 exit;
 ```
 
-###Add your account into the DB
+### Add your account into the DB
 ```
 mysql -u evemu -p
 INSERT INTO account (accountID, accountName, role, password, online, banned) VALUES(NULL, 'your_account_name', 5003499186008621056, 'your_password', 0, 0);
 exit;
 ```
-    
+
+### You are now ready!
+Edit `/server/etc/eve-server.xml` and fill DB creds (`evemu`/`evemu` by default)
