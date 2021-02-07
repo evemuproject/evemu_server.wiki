@@ -15,7 +15,7 @@
 
 ### Install requirements from core/extra/community
 ```
-sudo pacman -S cmake git base-devel mariadb zlib boost boost-libs utf8ccp
+sudo pacman -S cmake git base-devel mariadb zlib boost boost-libs utf8cpp
 ```
 
 ### Setup:
